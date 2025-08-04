@@ -1,0 +1,108 @@
+/* src/webview/chat.css */
+body {
+    font-family: var(--vscode-font-family, Arial, sans-serif);
+    margin: 0;
+    padding: 0;
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#chat-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 10px;
+    overflow: hidden; /* Ensure messages don't overflow parent */
+}
+
+#messages {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-bottom: 10px;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.message.user {
+    justify-content: flex-end;
+}
+
+.message.bot {
+    justify-content: flex-start;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 10px 12px;
+    border-radius: 18px;
+    line-height: 1.4;
+    word-wrap: break-word; /* Ensure long words wrap */
+}
+
+/* --- THIS IS THE CORRECTED BLOCK --- */
+.message.user .message-bubble {
+    /* Use theme colors for an active/selected item for better contrast */
+    background-color: var(--vscode-list-activeSelectionBackground);
+    color: var(--vscode-list-activeSelectionForeground);
+    border-bottom-right-radius: 2px;
+}
+
+.message.bot .message-bubble {
+    background-color: var(--vscode-input-background); /* Another VS Code color variable */
+    color: var(--vscode-editor-foreground);
+    border: 1px solid var(--vscode-input-border);
+    border-bottom-left-radius: 2px;
+}
+
+.message.bot.typing .message-bubble {
+    font-style: italic;
+    color: var(--vscode-editor-foreground);
+}
+
+#input-area {
+    display: flex;
+    padding: 10px 0;
+    border-top: 1px solid var(--vscode-editorGroup-border);
+    align-items: flex-end; /* Align input and button at bottom */
+}
+
+#chat-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid var(--vscode-input-border);
+    border-radius: 5px;
+    background-color: var(--vscode-input-background);
+    color: var(--vscode-input-foreground);
+    resize: none; /* Disable manual resizing */
+    min-height: 38px; /* Match button height */
+    max-height: 120px; /* Limit expansion */
+    overflow-y: auto; /* Enable scroll if content exceeds max-height */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+#chat-input:focus {
+    outline: none;
+    border-color: var(--vscode-focusBorder);
+}
+
+#send-button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    background-color: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    height: 38px; /* Fixed height for consistency */
+}
+
+#send-button:hover {
+    background-color: var(--vscode-button-hoverBackground);
+}

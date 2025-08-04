@@ -1,0 +1,32 @@
+<!-- src/webview/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <!--
+        The 'href' for chat.css and 'src' for chat.js are dynamically generated
+        by the VS Code extension (in extension.ts) using webview.asWebviewUri()
+        to ensure they are accessible within the webview's security context.
+        They would look something like:
+        <link href="vscode-resource:/c:/path/to/your/extension/src/webview/chat.css" rel="stylesheet">
+        <script src="vscode-resource:/c:/path/to/your/extension/src/webview/chat.js"></script>
+    -->
+    <link href="#" rel="stylesheet"> <!-- Placeholder for dynamic URI -->
+</head>
+<body>
+    <div id="chat-container">
+        <div id="messages"></div>
+        <div id="input-area">
+            <textarea id="chat-input" placeholder="Ask me anything..." rows="1"></textarea>
+            <button id="send-button">Send</button>
+        </div>
+    </div>
+    <script src="#"></script> <!-- Placeholder for dynamic URI -->
+    <!--
+        The acquireVsCodeApi() function is globally available in VS Code webviews
+        and is used to communicate back to the extension.
+    -->
+</body>
+</html>```

@@ -1,0 +1,49 @@
+# Node.js build and dependency folders
+out
+dist
+node_modules
+.vscode-test/
+*.vsix
+
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# IDE-specific files
+.vscode/
+.DS_Store
+
+# Test coverage and reports
+coverage/
+*.lcov
+
+# Miscellaneous
+.env
+.env.*
+*.bak
+*.orig
+*.rej
+*.sublime-workspace
+*.sublime-project
+
+# Compiled TypeScript files
+*.js.map
+*.d.ts
+
+# Webview build artifacts
+src/webview/*.css.map
+src/webview/*.js.map
